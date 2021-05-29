@@ -1,4 +1,4 @@
-The rain thief 2.0
+The Rain Thief 2.0
 ==================
 
 Sections
