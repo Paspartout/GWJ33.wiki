@@ -4,25 +4,94 @@ The Rain Thief 2.0
 Sections
 --------
 
-- Home Village/Settlement
-    - **Goal:** Serves as a tutorial and proving a bit more background lore/story
-    - Dry area
-    - Ideas
-        - Play around with color saturation?
-        - Speech bubbles to talk to villagers?
+### Home Village/Settlement/Decrepit Village
 
-- Intermediate Area
-    - **Goal:** Showing the transition between the dry and lush parts of the world
-    - Introduces harder levels and maybe some puzzles
+- **Goal** Serves as a tutorial and proving a bit more background lore/story
+- **Characters**
+    - The Thief (that's us!)
+    - Town Sage/Elder
+    - The suffering people
+- **Environment**
+    - Dead crops and trees
+    - Dry ground
+- **Gameplay**
+    - Small walkthrough/explore
+    - Basic platforming puzzles
+- **Ideas**
+    - Play around with color saturation?
+    - Speech bubbles to talk to villagers?
 
-- Opposing Village that guards the artifact
-    - **Goal:** Obtaining the grappling hook and introducing it?
-    - Show the player the richness of the opposing village?
+### The Middle Grounds
+
+- **Goal** Showing the transition between the dry and lush parts of the world
+- **Characters**
+    - Vengeful old man (ex-thief?) that gives grapple hook
+- **Environment**
+    - First half dry, second half light rain
+- **Gameplay**
+    - Basic Grappling Hook puzzles
+
+### Thriving oppising village
+- **Goal:** Show the player the richness of the opposing village?
+- **Characters**
+    - Town Guardian
+    - Town Sage
+    - The relieved people
+- **Environment**
+    - Decent rain
+- **Gameplay**
+    - Small walkthrough/explore
     - Add enemies that the player has to sneak by
 
-- Temple/Rain Artifact Fortress
-    - **Goal:** Put the players abilites to the test by climbing the top of the artifact
-    - Ideas
-        - Ruins in which the rain intensity effects the player physics
-        - Stronger enemies
-        - Having an opposing thief or protector of the artifact the player has to "defeat"
+### Their Tower
+
+- **Goal:** Show the player the richness of the opposing village?
+- **Characters**
+    - Town Guardian
+    - Town Sage
+    - The relieved people
+- **Environment**
+    - A crumbling tower ravaged by rain and war
+    - Thunderstorm/lots of rain and wind
+- **Gameplay**
+    - Rain can push player back
+    - Vertical climbing puzzles
+    - Outdoor and indoor areas
+- **Ideas**
+    - Having an opposing thief or protector of the artifact the player has to "defeat" as a boos
+    - Stronger enemies
+
+### Drying Village
+
+- **Characters**
+    - Town Sage
+    - The panicked people
+- **Environment**
+    - Similar to the opposing village but with damaged crops?
+- **Gameplay**
+    - Walkthrough/explore
+- **Ideas**
+    - Maybe race through it because you are chased by guards
+
+### The Shifting Grounds
+
+- **Characters**
+    - Vengeful old man (ex-thief?) that gives grapple hook
+- **Environment**
+    - The middle grounds, but the world has changed
+- **Gameplay**
+    - Moving platforms
+    - Sandstorms that blow the player back?
+    - Underground Section that gets shown by the ex-thief for escaping
+
+### The Bittersweet Village
+- **Characters**
+    - Town Sage
+    - The celebrating people
+- **Environment**
+    - Our home town but we place the artifact and the rain begins to fall
+- **Gameplay**
+    - Not much
+
+### Our Tower
+    - Needed?
