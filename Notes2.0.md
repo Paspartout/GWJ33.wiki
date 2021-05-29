@@ -61,6 +61,8 @@ Sections
     - Having an opposing thief or protector of the artifact the player has to "defeat" as a boos
     - Stronger enemies
 
+---
+
 ### Drying Village
 
 - **Goal:** Show the damage the player has done
