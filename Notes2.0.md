@@ -87,6 +87,8 @@ Sections
     - Moving platforms
     - Sandstorms that blow the player back?
     - Underground Section that gets shown by the ex-thief for escaping
+- **Ideas**
+    - On the way back you pull a lever and the cave collapses not allowing the enemies to follow you.
 
 ### The Bittersweet Village
 
