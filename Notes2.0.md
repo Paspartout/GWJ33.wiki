@@ -6,7 +6,7 @@ Sections
 
 ### Home Village/Settlement/Decrepit Village
 
-- **Goal** Serves as a tutorial and proving a bit more background lore/story
+- **Goal:** Serves as a tutorial and proving a bit more background lore/story
 - **Characters**
     - The Thief (that's us!)
     - Town Sage/Elder
@@ -23,7 +23,7 @@ Sections
 
 ### The Middle Grounds
 
-- **Goal** Showing the transition between the dry and lush parts of the world
+- **Goal:** Showing the transition between the dry and lush parts of the world
 - **Characters**
     - Vengeful old man (ex-thief?) that gives grapple hook
 - **Environment**
@@ -63,6 +63,7 @@ Sections
 
 ### Drying Village
 
+- **Goal:** Show the damage the player has done
 - **Characters**
     - Town Sage
     - The panicked people
@@ -75,6 +76,7 @@ Sections
 
 ### The Shifting Grounds
 
+- **Goal:** Having the player race to their village to secure the artifact
 - **Characters**
     - Vengeful old man (ex-thief?) that gives grapple hook
 - **Environment**
@@ -85,6 +87,8 @@ Sections
     - Underground Section that gets shown by the ex-thief for escaping
 
 ### The Bittersweet Village
+
+- **Goal:** Insert the artifact to the pedestal
 - **Characters**
     - Town Sage
     - The celebrating people
